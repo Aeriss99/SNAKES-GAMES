@@ -1,5 +1,9 @@
 # Snakes Games
 
+🎮 **Main sekarang:** https://aeriss99.github.io/SNAKES-GAMES/
+
+⭐ Kalau suka, kasih bintang ya!
+
 Game ular sederhana pakai HTML, CSS, dan JavaScript.
 
 ## Fitur
